@@ -1,7 +1,7 @@
 // internal/model/game/piece.go
 package game
 
-//import "fmt"
+import "fmt"
 
 type Color string
 
@@ -40,7 +40,6 @@ func (p *Piece) SetSymbol(symbol rune) {
 	p.symbol = symbol
 }
 
-// Реализация интерфейса fmt.Stringer для красивого вывода
 func (p *Piece) String() string {
 	return string(p.symbol)
 }
